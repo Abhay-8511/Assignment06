@@ -9,15 +9,25 @@ Build a basic web server using Node.js `http` module that handles multiple route
 
 Assign06/
 ├── server.js # Main entry point (creates server)
+
 ├── router.js # Router logic for handling routes
+
 ├── package.json # Project metadata
+
 ├── package-lock.json # Lockfile
+
 └── public/ # Static files (HTML + CSS)
+
 ├── home.html
+
 ├── about.html
+
 ├── contact.html
+
 ├── services.html
+
 ├── booking.html   # this hit 404 not found
+
 ├── styles.css
 
 
@@ -63,11 +73,11 @@ Assign06/
 
 ## Open a browser and visit:
 
-1. [(http://localhost:3000/home)]
-2. [(http://localhost:3000/about)]
-3. [(http://localhost:3000/contact)]
-4. [(http://localhost:3000/services)]
-5. [(http://localhost:3000/booking)] → shows 404 page
+1. http://localhost:3000/home
+2. http://localhost:3000/about
+3. http://localhost:3000/contact
+4. http://localhost:3000/services
+5. http://localhost:3000/booking → shows 404 page
 
 ---
 
