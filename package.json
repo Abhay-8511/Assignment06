@@ -1,0 +1,11 @@
+{
+  "name": "laundry-pro",
+  "version": "1.0.0",
+  "description": "Laundry Pro - Simple Node.js HTTP server assignment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Abhay",
+  "license": "MIT"
+}
